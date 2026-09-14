@@ -1,0 +1,13 @@
+[200~cat > .gitignore << 'EOF'
+venv/
+.venv/
+env/
+.env
+.env.local
+chroma_db/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/
